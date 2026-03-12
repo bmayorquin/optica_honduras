@@ -49,7 +49,7 @@ export default function Services() {
           onClick={() => router.back()}
           className="bg-gray-300 hover:bg-red-600 text-black hover:text-white py-2 px-4 rounded transition"
         >
-          ← Volver
+           Volver
         </button>
       </div>
 

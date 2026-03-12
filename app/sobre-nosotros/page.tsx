@@ -59,6 +59,7 @@ export default function SobreNosotrosPage() {
 
     <div className="flex flex-col">
       <label className="font-semibold mb-2">Teléfono / Celular *</label>
+      
       <input
         type="tel"
         placeholder=""
@@ -96,7 +97,7 @@ export default function SobreNosotrosPage() {
   <p className="text-gray-700 mt-6 text-center">
     O envíanos tu información directamente a: <br/>
     <strong>Email:</strong> contrataciones@unilen.com <br/>
-    <strong>Teléfono:</strong> 9857-6777
+    <strong>Teléfono:</strong> 8795-4789
   </p>
 </section>
 
